@@ -1,40 +1,40 @@
 METAR Southeast Asia, SGT day 2026-12-06
 UTC window: 2026-12-05T16:00Z to 2026-12-06T16:00Z (end exclusive)
-Generated: 2026-12-06 17:39Z
+Generated: 2026-12-06 22:12Z
 
-Stations requested: 148
-Stations returning data: 122
-Stations with zero data: 26
+Stations requested: 88
+Stations returning data: 74
+Stations with zero data: 14
 Stations whose request failed after retries: 0
-Total observations: 3689
+Total observations: 2029
 
 Observations per country:
-  Singapore: 107 obs from 3 stations
-  Malaysia: 707 obs from 25 stations
-  Indonesia: 1134 obs from 27 stations
+  Singapore: 0 obs
+  Malaysia: 0 obs
+  Indonesia: 336 obs from 8 stations
   Thailand: 750 obs from 35 stations
   Vietnam: 478 obs from 10 stations
   Philippines: 220 obs from 11 stations
   Cambodia: 104 obs from 3 stations
   Laos: 80 obs from 5 stations
   Myanmar: 61 obs from 2 stations
-  Brunei: 48 obs from 1 stations
+  Brunei: 0 obs
   Timor-Leste: 0 obs
 
-Networks skipped (missing or empty listing): BN__ASOS, TL__ASOS
-Stations with zero data: WABP (ID__ASOS), WADA (ID__ASOS), WAHQ (ID__ASOS), WAKK (ID__ASOS), WALR (ID__ASOS), WAML (ID__ASOS), WARJ (ID__ASOS), WARQ (ID__ASOS), WARS (ID__ASOS), WATL (ID__ASOS), WAYY (ID__ASOS), WIPT (ID__ASOS), WIJJ (ID__ASOS - not in listing), WIPL (ID__ASOS - not in listing), WIPK (ID__ASOS - not in listing), WAOP (ID__ASOS - not in listing), VTPN (TH__ASOS), VTPT (TH__ASOS), VTSH (TH__ASOS), VTSK (TH__ASOS), RPLV (PH__ASOS), RPVO (PH__ASOS), VDDS (KH__ASOS), VDPP (KH__ASOS), VDSR (KH__ASOS), VYNT (MM__ASOS)
+Networks skipped (missing or empty listing): SG__ASOS, MY__ASOS, ID__ASOS, BN__ASOS, TL__ASOS
+Stations with zero data: VTPN (TH__ASOS), VTPT (TH__ASOS), VTSH (TH__ASOS), VTSK (TH__ASOS), RPLV (PH__ASOS), RPVO (PH__ASOS), VDDS (KH__ASOS), VDPP (KH__ASOS), VDSR (KH__ASOS), VYNT (MM__ASOS), WIJJ (ID__ASOS - not in listing), WIPL (ID__ASOS - not in listing), WIPK (ID__ASOS - not in listing), WAOP (ID__ASOS - not in listing)
 Stations whose request failed (data status unknown): none
 
 Haze watchlist (Sumatra/Kalimantan):
-  WIPP Palembang: 42 obs
-  WIBB Pekanbaru: 42 obs
-  WIOO Pontianak: 42 obs
-  WAOO Banjarmasin: 42 obs
-  WIMM Medan: 42 obs
-  WIEE Padang (Minangkabau): 42 obs
+  WIPP Palembang: 42 obs; not in any IEM network listing (no data available from IEM)
+  WIBB Pekanbaru: 42 obs; not in any IEM network listing (no data available from IEM)
+  WIOO Pontianak: 42 obs; not in any IEM network listing (no data available from IEM)
+  WAOO Banjarmasin: 42 obs; not in any IEM network listing (no data available from IEM)
+  WIMM Medan: 42 obs; not in any IEM network listing (no data available from IEM)
+  WIEE Padang (Minangkabau): 42 obs; not in any IEM network listing (no data available from IEM)
   WIJJ Jambi: 0 obs; not in any IEM network listing (no data available from IEM)
   WIPL Bengkulu: 0 obs; not in any IEM network listing (no data available from IEM)
   WIPK Pangkal Pinang: 0 obs; not in any IEM network listing (no data available from IEM)
-  WALL Balikpapan: 42 obs
+  WALL Balikpapan: 42 obs; not in any IEM network listing (no data available from IEM)
   WAOP Palangkaraya: 0 obs; not in any IEM network listing (no data available from IEM)
-  WAQQ Tarakan: 42 obs
+  WAQQ Tarakan: 42 obs; not in any IEM network listing (no data available from IEM)
