@@ -1,24 +1,24 @@
 METAR Southeast Asia, SGT day 2026-12-18
 UTC window: 2026-12-17T16:00Z to 2026-12-18T16:00Z (end exclusive)
-Generated: 2026-12-17 19:34Z
+Generated: 2026-12-17 20:34Z
 
 Stations requested: 148
 Stations returning data: 88
 Stations with zero data: 60
 Stations whose request failed after retries: 0
-Total observations: 391
+Total observations: 471
 
 Observations per country:
-  Singapore: 16 obs from 3 stations
-  Malaysia: 112 obs from 25 stations
+  Singapore: 20 obs from 3 stations
+  Malaysia: 141 obs from 25 stations
   Indonesia: 108 obs from 27 stations
-  Thailand: 58 obs from 10 stations
-  Vietnam: 53 obs from 10 stations
-  Philippines: 28 obs from 10 stations
+  Thailand: 74 obs from 10 stations
+  Vietnam: 74 obs from 10 stations
+  Philippines: 34 obs from 10 stations
   Cambodia: 0 obs
   Laos: 2 obs from 1 stations
-  Myanmar: 7 obs from 1 stations
-  Brunei: 7 obs from 1 stations
+  Myanmar: 9 obs from 1 stations
+  Brunei: 9 obs from 1 stations
   Timor-Leste: 0 obs
 
 Networks skipped (missing or empty listing): BN__ASOS, TL__ASOS
