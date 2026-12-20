@@ -1,24 +1,24 @@
 METAR Southeast Asia, SGT day 2026-12-21
 UTC window: 2026-12-20T16:00Z to 2026-12-21T16:00Z (end exclusive)
-Generated: 2026-12-20 18:34Z
+Generated: 2026-12-20 19:34Z
 
 Stations requested: 148
 Stations returning data: 89
 Stations with zero data: 59
 Stations whose request failed after retries: 0
-Total observations: 344
+Total observations: 468
 
 Observations per country:
-  Singapore: 12 obs from 3 stations
-  Malaysia: 83 obs from 25 stations
-  Indonesia: 133 obs from 27 stations
-  Thailand: 43 obs from 11 stations
-  Vietnam: 41 obs from 10 stations
-  Philippines: 19 obs from 10 stations
+  Singapore: 16 obs from 3 stations
+  Malaysia: 111 obs from 25 stations
+  Indonesia: 185 obs from 27 stations
+  Thailand: 59 obs from 11 stations
+  Vietnam: 55 obs from 10 stations
+  Philippines: 25 obs from 10 stations
   Cambodia: 0 obs
   Laos: 3 obs from 1 stations
-  Myanmar: 5 obs from 1 stations
-  Brunei: 5 obs from 1 stations
+  Myanmar: 7 obs from 1 stations
+  Brunei: 7 obs from 1 stations
   Timor-Leste: 0 obs
 
 Networks skipped (missing or empty listing): BN__ASOS, TL__ASOS
@@ -26,15 +26,15 @@ Stations with zero data: WABP (ID__ASOS), WADA (ID__ASOS), WAHQ (ID__ASOS), WAKK
 Stations whose request failed (data status unknown): none
 
 Haze watchlist (Sumatra/Kalimantan):
-  WIPP Palembang: 5 obs
-  WIBB Pekanbaru: 5 obs
-  WIOO Pontianak: 5 obs
-  WAOO Banjarmasin: 5 obs
-  WIMM Medan: 5 obs
-  WIEE Padang (Minangkabau): 5 obs
+  WIPP Palembang: 7 obs
+  WIBB Pekanbaru: 7 obs
+  WIOO Pontianak: 7 obs
+  WAOO Banjarmasin: 7 obs
+  WIMM Medan: 7 obs
+  WIEE Padang (Minangkabau): 7 obs
   WIJJ Jambi: 0 obs; not in any IEM network listing (no data available from IEM)
   WIPL Bengkulu: 0 obs; not in any IEM network listing (no data available from IEM)
   WIPK Pangkal Pinang: 0 obs; not in any IEM network listing (no data available from IEM)
-  WALL Balikpapan: 5 obs
+  WALL Balikpapan: 7 obs
   WAOP Palangkaraya: 0 obs; not in any IEM network listing (no data available from IEM)
-  WAQQ Tarakan: 5 obs
+  WAQQ Tarakan: 7 obs
