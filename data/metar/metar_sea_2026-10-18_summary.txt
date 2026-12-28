@@ -1,6 +1,6 @@
 METAR Southeast Asia, SGT day 2026-10-18
 UTC window: 2026-10-17T16:00Z to 2026-10-18T16:00Z (end exclusive)
-Generated: 2026-11-16 04:39Z
+Generated: 2026-12-28 16:34Z
 
 Stations requested: 148
 Stations returning data: 122
