@@ -1,24 +1,24 @@
 METAR Southeast Asia, SGT day 2026-12-31
 UTC window: 2026-12-30T16:00Z to 2026-12-31T16:00Z (end exclusive)
-Generated: 2026-12-31 13:35Z
+Generated: 2026-12-31 16:34Z
 
 Stations requested: 148
 Stations returning data: 122
 Stations with zero data: 26
 Stations whose request failed after retries: 0
-Total observations: 3459
+Total observations: 3794
 
 Observations per country:
-  Singapore: 96 obs from 3 stations
-  Malaysia: 650 obs from 25 stations
-  Indonesia: 1125 obs from 27 stations
-  Thailand: 703 obs from 35 stations
-  Vietnam: 419 obs from 10 stations
-  Philippines: 202 obs from 11 stations
+  Singapore: 104 obs from 3 stations
+  Malaysia: 712 obs from 25 stations
+  Indonesia: 1259 obs from 27 stations
+  Thailand: 752 obs from 35 stations
+  Vietnam: 471 obs from 10 stations
+  Philippines: 217 obs from 11 stations
   Cambodia: 101 obs from 3 stations
-  Laos: 72 obs from 5 stations
-  Myanmar: 48 obs from 2 stations
-  Brunei: 43 obs from 1 stations
+  Laos: 77 obs from 5 stations
+  Myanmar: 53 obs from 2 stations
+  Brunei: 48 obs from 1 stations
   Timor-Leste: 0 obs
 
 Networks skipped (missing or empty listing): BN__ASOS, TL__ASOS
@@ -26,15 +26,15 @@ Stations with zero data: WABP (ID__ASOS), WADA (ID__ASOS), WAHQ (ID__ASOS), WAKK
 Stations whose request failed (data status unknown): none
 
 Haze watchlist (Sumatra/Kalimantan):
-  WIPP Palembang: 38 obs
-  WIBB Pekanbaru: 42 obs
-  WIOO Pontianak: 42 obs
-  WAOO Banjarmasin: 41 obs
-  WIMM Medan: 42 obs
-  WIEE Padang (Minangkabau): 41 obs
+  WIPP Palembang: 43 obs
+  WIBB Pekanbaru: 47 obs
+  WIOO Pontianak: 47 obs
+  WAOO Banjarmasin: 46 obs
+  WIMM Medan: 47 obs
+  WIEE Padang (Minangkabau): 46 obs
   WIJJ Jambi: 0 obs; not in any IEM network listing (no data available from IEM)
   WIPL Bengkulu: 0 obs; not in any IEM network listing (no data available from IEM)
   WIPK Pangkal Pinang: 0 obs; not in any IEM network listing (no data available from IEM)
-  WALL Balikpapan: 41 obs
+  WALL Balikpapan: 46 obs
   WAOP Palangkaraya: 0 obs; not in any IEM network listing (no data available from IEM)
-  WAQQ Tarakan: 42 obs
+  WAQQ Tarakan: 47 obs
